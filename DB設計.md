@@ -5,30 +5,30 @@
 |--------------------|-----------------------|-----------|-----|--------------------------------------------|
 | id | ID | bigint(20) | PK | auto increment |
 | status | ステータス | INT(11) | | データのステータスを管理する |
-| client_id | クライアントID | bigint(20) | FK | データのクライアントIDを管理する |
+| client_id | クライアントID | bigint(20) | FK | データのクライアントIDを管理し、clientテーブルのidと紐付けられている |
 | blog_title | ブログタイトル | varchar(100) | | データのブログタイトルを管理する |
-| blog_description | ブログ説明 | varchar(500) | | データのブログ説明を管理する |
-| blog_keywords | ブログキーワード | varchar(500) | | データのブログキーワードを管理する |
-| blog_author_name | ブログ著者名 | varchar(500) | | データのブログ著者名を管理する |
-| blog_header_image | ブログヘッダー画像 | mediumblob | | データのブログヘッダー画像を管理する |
-| blog_header_image_ext | ブログヘッダー画像ファイル名 | varchar(10) | | データのブログヘッダー画像ファイル名を管理する |
-| blog_favicon_image | ファビコン画像 | mediumblob | | データのファビコン画像を管理する |
+| blog_description | ブログの説明 | varchar(500) | | データのブログの説明を管理する |
+| blog_keywords | ブログのキーワード | varchar(500) | | データのブログのキーワードを管理する |
+| blog_author_name | 投稿署名 | varchar(500) | | データの投稿署名を管理する |
+| blog_header_image | ヘッダーイメージ | mediumblob | | データのヘッダーイメージ(バイナリファイル)を管理する |
+| blog_header_image_ext | ヘッダーイメージファイル名 | varchar(10) | | データのヘッダーイメージファイル名を管理する |
+| blog_favicon_image | favicon.ico | mediumblob | | データのfavicon.ico(バイナリファイル)を管理する |
 | blog_favicon_image_ext | ファビコン画像ファイル名 | varchar(10) | | データのファビコン画像ファイル名を管理する |
-| blog_favicon180_image | ファビコン画像180 | mediumblob | | データのファビコン画像180を管理する |
-| blog_favicon180_image_ext | ファビコン画像180ファイル名 | varchar(10) | | データのファビコン画像180ファイル名を管理する |
-| blog_default_eye_catch_image | アイキャッチ画像 | mediumblob | | データのアイキャッチ画像を管理する |
-| blog_default_eye_catch_image_ext | アイキャッチ画像ファイル名 | varchar(10) | | データのアイキャッチ画像ファイル名を管理する |
-| analytics_ua_code | アナリティクスコード | varchar(50) | | データのアナリティクスコードを管理する |
+| blog_favicon180_image | apple.touch.icon-180x180.png | mediumblob | | データのapple.touch.icon-180x180.png(バイナリファイル)を管理する |
+| blog_favicon180_image_ext | apple.touch.icon-180x180.pngファイル名 | varchar(10) | | データのapple.touch.icon-180x180.pngファイル名を管理する |
+| blog_default_eye_catch_image | デフォルトアイキャッチ画像 | mediumblob | | データのデフォルトアイキャッチ画像(バイナリファイル)を管理する |
+| blog_default_eye_catch_image_ext | デフォルトアイキャッチ画像ファイル名 | varchar(10) | | データのデフォルトアイキャッチ画像ファイル名を管理する |
+| analytics_ua_code | Google Analytiesコード | varchar(50) | | データのGoogle Analytiesコードを管理する |
 | created_at | 登録日時 | datetime | | データの登録日時を管理する |
 | updated_at | 更新日時 | datetime | | データの更新日時を管理する |
 
-# ブログテーブル（blog_entry）
+# ブログエントリーテーブル（blog_entry）
 | 物理名 | 論理名 | 型 | key | memo |
 |--------------------|-----------------------|-----------|-----|--------------------------------------------|
 | id | ID | bigint(20) | PK | auto increment |
 | status | ステータス | INT(11) |  | データのステータスを管理する |
-| client_id | クライアントID | bigint(20) | FK | データのクライアントIDを管理する |
-| blog_id | ブログID | bigint(20) | FK | データのブログIDを管理する |
+| client_id | クライアントID | bigint(20) | FK | データのクライアントIDを管理し、clientテーブルのidと紐付けられている |
+| blog_id | ブログID | bigint(20) | FK | データのブログIDを管理し、blogテーブルのidと紐付けられている |
 | blog_entry_code | ブログエントリーコード | bigint(20) |  | データのブログエントリーコードを管理する |
 | title | タイトル | varchar(200) |  | データのタイトルを管理する |
 | contents | 本文 | mediumtext |  | データの本文を管理する |
