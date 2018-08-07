@@ -11,13 +11,13 @@
 | blog_keywords | ブログのキーワード | varchar(500) | | データのブログのキーワードを管理する |
 | blog_author_name | 投稿者名 | varchar(500) | | データの投稿者名を管理する |
 | blog_header_image | ヘッダーイメージ | mediumblob | | データのヘッダーイメージ(バイナリファイル)を管理する |
-| blog_header_image_ext | ヘッダーイメージファイル名 | varchar(10) | | データのヘッダーイメージファイル名を管理する |
+| blog_header_image_ext | ヘッダーイメージファイル拡張子 | varchar(10) | | データのヘッダーイメージファイル拡張子を管理する |
 | blog_favicon_image | favicon.ico | mediumblob | | データのfavicon.ico(バイナリファイル)を管理する |
-| blog_favicon_image_ext | favicon.icoファイル名 | varchar(10) | | データのfavicon.icoファイル名を管理する |
+| blog_favicon_image_ext | favicon.icoファイル拡張子 | varchar(10) | | データのfavicon.icoファイル拡張子を管理する |
 | blog_favicon180_image | apple-touch-icon-180x180.png | mediumblob | | データのapple-touch-icon-180x180.png(バイナリファイル)を管理する |
-| blog_favicon180_image_ext | apple-touch-icon-180x180.pngファイル名 | varchar(10) | | データのapple-touch-icon-180x180.pngファイル名を管理する |
+| blog_favicon180_image_ext | apple-touch-icon-180x180.pngファイル拡張子 | varchar(10) | | データのapple-touch-icon-180x180.pngファイル拡張子を管理する |
 | blog_default_eye_catch_image | デフォルトアイキャッチ画像 | mediumblob | | データのデフォルトアイキャッチ画像(バイナリファイル)を管理する |
-| blog_default_eye_catch_image_ext | デフォルトアイキャッチ画像ファイル名 | varchar(10) | | データのデフォルトアイキャッチ画像ファイル名を管理する |
+| blog_default_eye_catch_image_ext | デフォルトアイキャッチ画像ファイル拡張子 | varchar(10) | | データのデフォルトアイキャッチ画像ファイル拡張子を管理する |
 | analytics_ua_code | Google Analyticsコード | varchar(50) | | Google Analyticsコードを管理する |
 | created_at | 登録日時 | datetime | | データの登録日時を管理する |
 | updated_at | 更新日時 | datetime | | データの更新日時を管理する |
@@ -38,7 +38,7 @@
 | seo_keywords | SEO KEYWORDS | varchar(200) |  | データのSEO KEYWORDSを管理する |
 | slug | SLUG | varchar(50) |  | データのSLUGを管理する |
 | eye_catch_image | アイキャッチ画像 | mediumblob |  | データのアイキャッチ画像(バイナリファイル)を管理する |
-| eye_catch_image_ext | アイキャッチ画像ファイル名 | varchar(10) |  | データのアイキャッチ画像ファイル名を管理する |
+| eye_catch_image_ext | アイキャッチ画像ファイル拡張子 | varchar(10) |  | データのアイキャッチ画像ファイル拡張子を管理する |
 | view_count | ページビューカウント | bigint(20) |  | データのページビューカウントを管理する |
 | created_at | 登録日時 | datetime |  | データの登録日時を管理する |
 | updated_at | 更新日時 | datetime |  | データの更新日時を管理する |
@@ -52,7 +52,7 @@
 | blog_entry_id | ブログエントリーID | bigint(20) | FK | データのブログエントリーIDを管理し、blog_entryテーブルのidと紐付けられている |
 | image_code | イメージコード | varchar(16) |  | データのイメージコードを管理する |
 | image | 画像 | mediumblob |  | データの画像(バイナリファイル)を管理する |
-| image_ext | 画像ファイル名 | varchar(10) |  | データの画像ファイル名を管理する |
+| image_ext | 画像ファイル拡張子 | varchar(10) |  | データの画像ファイル拡張子を管理する |
 | created_at | 登録日時 | datetime |  | データの登録日時を管理する |
 | updated_at | 更新日時 | datetime |  | データの更新日時を管理する |
 
@@ -93,7 +93,7 @@
 | password | パスワード | varchar(60) |  | データのパスワードを管理する |
 | client_profile | クライアントプロフィール | mediumtext |  | データのクライアントプロフィールを管理する |
 | client_profile_image | クライアントプロフィール画像 | mediumblob |  | データのクライアントプロフィール画像(バイナリファイル)を管理する |
-| client_profile_image_ext | クライアントプロフィール画像名 | varchar(10) |  | データのクライアントプロフィール画像名を管理する |
+| client_profile_image_ext | クライアントプロフィール画像ファイル拡張子 | varchar(10) |  | データのクライアントプロフィール画像ファイル拡張子を管理する |
 | client_copyright | クライアントコピーライト | varchar(50) |  | データのクライアントコピーライトを管理する |
 | created_at | 登録日時 | datetime |  | データの登録日時を管理する |
 | updated_at | 更新日時 | datetime |  | データの更新日時を管理する |
